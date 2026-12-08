@@ -1,4 +1,4 @@
-# WinGuiBot — language file (English). UTF-8. KEY=value. \n = newline. {0}/{1} = substitutions.
+# ConvertBot — language file (English). UTF-8. KEY=value. \n = newline. {0}/{1} = substitutions.
 # This file OVERRIDES the texts built into the exe. The updater syncs it from the repo
 # via a signed manifest (manifest.json). No file = the built-in texts are used.
 STATUS_IDLE=Idle

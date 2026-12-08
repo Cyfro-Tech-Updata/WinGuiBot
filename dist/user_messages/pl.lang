@@ -1,4 +1,4 @@
-# WinGuiBot — plik językowy (polski). UTF-8. KEY=wartość. \n = nowa linia. {0}/{1} = podstawienia.
+# ConvertBot — plik językowy (polski). UTF-8. KEY=wartość. \n = nowa linia. {0}/{1} = podstawienia.
 # Ten plik NADPISUJE teksty wbudowane w exe. Aktualizator synchronizuje go z repo
 # przez podpisany manifest (manifest.json). Brak pliku = używane są teksty z kodu.
 STATUS_IDLE=Bezczynny
