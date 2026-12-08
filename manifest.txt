@@ -1,0 +1,7 @@
+# manifest aktualizacji ConvertBot -- wersja v1.2.0
+# 2 plikow -- wrzuc je WSZYSTKIE (rozpakowane) do repo pod dist/, a ten manifest jako manifest.json w katalogu glownym
+# ConvertBot.exe NIE jest tu wymieniony -- idzie przez release.json
+# files_digest = b8340edf83ef96cc387cf20d5001f8b0287a282128a53ceeec2235a5774d3e01  (to jest podpisywane, nie sam naglowek)
+
+user_messages/en.lang	310a1a19e980d4b36a18e9a7d7b9f4d1366c2300ddefa2447c7ef2c6e926277b	1194
+user_messages/pl.lang	d4adc50bdc5dde8e854b1d86cc2a88aedf68b7e20977cf72b4a0c9a65a552286	1275

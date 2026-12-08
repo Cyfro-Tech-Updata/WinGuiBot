@@ -1,17 +1,17 @@
 {
-  "version": "v1.2.0p",
+  "version": "v1.2.0",
   "files": [
     {
       "path": "user_messages/en.lang",
-      "sha256": "9c9510772ea456ebb8ed8eabc97923b812cfa0c82343d3d5277b8226b4bb8f03",
-      "size": 1193
+      "sha256": "310a1a19e980d4b36a18e9a7d7b9f4d1366c2300ddefa2447c7ef2c6e926277b",
+      "size": 1194
     },
     {
       "path": "user_messages/pl.lang",
-      "sha256": "f3041c617914820073df3e2d7cfab068f584522d271549db2506785badbd478b",
-      "size": 1274
+      "sha256": "d4adc50bdc5dde8e854b1d86cc2a88aedf68b7e20977cf72b4a0c9a65a552286",
+      "size": 1275
     }
   ],
-  "files_digest": "abc6cb464f4ace2bb3f08f8ea14e1268225fc954e87469b38d41facd78e1b864",
-  "sig": "XHHnmgZCEVUBoIBVb30B/eCC+DXThOB3sPc+PNvIq3ZAaKySvtXCoI73n64CJivSxfRrVavggKdvX6EedbqVXQ=="
+  "files_digest": "b8340edf83ef96cc387cf20d5001f8b0287a282128a53ceeec2235a5774d3e01",
+  "sig": "QIPoEFcElgpF5hcut7pSmXuQRJhHzwu2Jy3+oTnwfN0+GnRo8TiCh8e1To4kAvw0zLJmeunYrFe27uUBJGdjwA=="
 }
